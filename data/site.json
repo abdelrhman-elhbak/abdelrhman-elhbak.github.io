@@ -222,7 +222,7 @@
         "Next.js front end on top of the Supabase API."
       ],
       "impact": "One platform that screens and ranks CVs on six weighted criteria and runs the recruitment cycle — screening, ranking, scheduling — as an automated pipeline, with each tenant's data isolated at the database level.",
-      "github": "https://github.com/abdo2632002/N8N-graduation-project-AI-Recruitment-Pipeline-Screen-Rank-Schedule-",
+      "github": "https://github.com/abdelrhman-elhbak/N8N-graduation-project-AI-Recruitment-Pipeline-Screen-Rank-Schedule-",
       "demo": "",
       "cover": "",
       "diagram": "smarthire",
@@ -407,7 +407,7 @@
       },
       {
         "label": "GitHub",
-        "url": "https://github.com/abdo2632002",
+        "url": "https://github.com/abdelrhman-elhbak",
         "icon": "github"
       }
     ],
