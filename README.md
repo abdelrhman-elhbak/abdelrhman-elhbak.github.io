@@ -1,4 +1,4 @@
-# abdo2632002.github.io
+# abdelrhman-elhbak.github.io
 
 Personal portfolio of **Abdelrhman Elhbak** — Data & Business Analyst, Power BI & AI workflow automation.
 
@@ -23,7 +23,7 @@ Every word on the page comes from one file: `data/site.json`.
 
 ### From the browser (normal way)
 
-Open **https://abdo2632002.github.io/admin.html** and connect with a GitHub fine-grained
+Open **https://abdelrhman-elhbak.github.io/admin.html** and connect with a GitHub fine-grained
 personal access token that has *Contents: Read and write* on this repository only. The token is
 kept in that browser's `localStorage` and is never written to the repository.
 
@@ -42,4 +42,4 @@ regenerate it instead of editing it by hand if you add new utility classes.
 
 ## Live
 
-https://abdo2632002.github.io/
+https://abdelrhman-elhbak.github.io/
