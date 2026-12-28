@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="referrer" content="no-referrer" />
+<title>Portfolio CMS</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/admin.css" />
+</head>
+<body>
+
+<!-- ============ AUTH ============ -->
+<section id="auth-view" class="auth">
+  <div class="auth-card">
+    <div class="brand" style="margin-bottom:18px">
+      <span class="mark">AE</span>
+      <span>Portfolio CMS<span class="repo">private</span></span>
+    </div>
+    <h1>Connect to GitHub</h1>
+    <p class="lead">Sign in with a fine-grained personal access token that has <strong>Contents: Read and write</strong> on the portfolio repository. It is stored only in this browser.</p>
+
+    <label class="field"><span>Owner</span>
+      <input type="text" id="auth-owner" value="abdo2632002" autocomplete="off" spellcheck="false">
+    </label>
+    <label class="field"><span>Repository</span>
+      <input type="text" id="auth-repo" value="abdo2632002.github.io" autocomplete="off" spellcheck="false">
+    </label>
+    <label class="field"><span>Branch</span>
+      <input type="text" id="auth-branch" value="main" autocomplete="off" spellcheck="false">
+    </label>
+    <label class="field"><span>Personal access token</span>
+      <input type="password" id="auth-token" placeholder="github_pat_…" autocomplete="off" spellcheck="false">
+    </label>
+
+    <div style="display:flex;gap:8px;align-items:center;margin-top:6px">
+      <button type="button" class="btn primary" id="auth-connect">Connect</button>
+      <span class="help" id="auth-status"></span>
+    </div>
+
+    <div class="auth-note">
+      <strong>How to create the token:</strong> GitHub → Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token.
+      Repository access: <em>Only select repositories</em> → <em>abdo2632002.github.io</em>. Permissions: <em>Contents → Read and write</em>.
+      Nothing is sent anywhere except api.github.com, and it never lands in the repository.
+    </div>
+  </div>
+</section>
+
+<!-- ============ APP ============ -->
+<div id="app-view" class="hidden">
+  <header class="topbar">
+    <div class="brand">
+      <span class="mark">AE</span>
+      <span>Portfolio CMS<span class="repo" id="repo-label">abdo2632002/abdo2632002.github.io · main</span></span>
+    </div>
+    <div class="topbar-actions">
+      <span id="dirty" class="dirty hidden">● Unsaved changes</span>
+      <button type="button" class="btn" id="btn-view">View site ↗</button>
+      <button type="button" class="btn" id="btn-reload">Reload</button>
+      <button type="button" class="btn primary" id="btn-publish">Publish to GitHub</button>
+      <button type="button" class="btn danger" id="btn-logout">Logout</button>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="CMS sections"></nav>
+  <div id="status" class="status hidden" role="status"></div>
+  <main id="panel" class="panel"></main>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/diagrams.js"></script>
+<script src="assets/admin.js"></script>
+</body>
+</html>
