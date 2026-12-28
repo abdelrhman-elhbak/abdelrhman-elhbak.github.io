@@ -39,7 +39,7 @@
     "work": {
       "number": "02.",
       "title": "Featured Case Studies",
-      "subtitle": "Four systems, each one built to replace a manual process. Open any card for the problem, the architecture, and the impact.",
+      "subtitle": "Real systems built to replace manual work. Filter by track or open any card for the problem, architecture, and impact.",
       "visible": true
     },
     "experience": {
@@ -182,7 +182,7 @@
       }
     ],
     "biPreview": {
-      "enabled": true,
+      "enabled": false,
       "title": "Live BI Preview",
       "intro": "The same shape as the dashboards I build — pick a department and the KPIs and charts follow.",
       "note": "Sample data for demonstration. The production versions run in Power BI over the client's own data."
