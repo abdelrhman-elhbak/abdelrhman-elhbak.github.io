@@ -57,12 +57,12 @@
   },
   "hero": {
     "eyebrow": "Cairo, Egypt",
-    "eyebrowNote": "1st place — DEPI Data Analysis",
+    "eyebrowNote": "Dual DEPI Scholar (Data & AI)",
     "name": "Abdelrhman Elhbak",
     "role": "Data & Business Analyst | Power BI & AI Workflow Automation",
     "bio": "I build the reporting layer operations actually run on: centralized tracking systems, validated datasets, and Power BI dashboards that turn multi-project work into executive KPIs — then automate the workflow around them with n8n.",
     "badge": "Open to Data/Business Analyst, BI & AI Automation roles (On-site · Hybrid · Remote)",
-    "portrait": "profile.jpg",
+    "portrait": "assets/portrait-1798436031566.jpeg",
     "currently": {
       "label": "Currently",
       "title": "Freelance Data Analyst · Moassast Zawag"
