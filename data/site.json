@@ -95,9 +95,9 @@
       },
       {
         "label": "Automation",
-        "value": "16",
+        "value": "16+",
         "accent": "",
-        "sublabel": "n8n AI workflows shipped"
+        "sublabel": "n8n workflows built"
       },
       {
         "label": "Scale",
@@ -109,14 +109,14 @@
         "label": "Coverage",
         "value": "5",
         "accent": "",
-        "sublabel": "Departments automated"
+        "sublabel": "Departments tracked"
       }
     ],
     "techStack": [
       {
         "category": "BI",
         "name": "Power BI",
-        "note": ""
+        "note": "DAX / Power Query"
       },
       {
         "category": "BI",
@@ -161,7 +161,9 @@
       "Python (Basic)",
       "Data Quality Assurance",
       "Process Automation",
-      "Stakeholder Reporting"
+      "Stakeholder Reporting",
+      "Google Sheets",
+      "Webhooks & APIs"
     ],
     "howIWork": [
       {
