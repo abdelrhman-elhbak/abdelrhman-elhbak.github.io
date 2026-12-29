@@ -283,6 +283,49 @@
         "assets/projects/project-1798561402676-9.png",
         "assets/projects/project-1798561402676-10.png"
       ]
+    },
+    {
+      "id": "project-1798563005798",
+      "title": "Automated 3-List SharePoint Partnership Management System (Moassast Zawag)",
+      "category": "Data Systems",
+      "date": "Dec 2026 · Remote Client (KSA)",
+      "featured": true,
+      "summary": "Designed and automated a 3-list relational SharePoint partnership lifecycle system for Moassast Zawag using Microsoft Forms and Power Automate. Covers partner intake, sequential partner coding (001/002) to separate repeat engagements, active partnership milestone logging, and duplicate-safe dual evaluations (partner + organization) structured for upcoming Power BI analytics.",
+      "metrics": [
+        "3 Relational Lists",
+        "2 Power Automate Flows",
+        "Auto Partner Coding (001)",
+        "Dual Evaluation Schema"
+      ],
+      "tech": [
+        "SharePoint",
+        "Power Automate",
+        "Microsoft Forms",
+        "Relational Data Modeling",
+        "Workflow Automation",
+        "Power BI-Ready Schema"
+      ],
+      "problem": "Partnership requests, contract follow-ups, and post-engagement evaluations needed a structured end-to-end lifecycle instead of scattered emails and manual logs. A core challenge was cleanly distinguishing repeat partnerships with the same organization while enforcing consistent linking between requests, operational milestones, and two-sided evaluations so the data would be analytics-ready from day one.",
+      "architecture": [
+        "3-List Relational SharePoint Architecture: Built three connected lists—Partnership Requests & Data (master registry), Partnership Activity/Movements (step-by-step milestone tracking linked via Lookup), and Partnership Evaluations (paired partner & organization reviews linked to the parent request).",
+        "Intake & Auto-Coding Flow (PartnershipChoices): Connected a Microsoft Forms intake form via Power Automate to parse submissions, query existing SharePoint items, compute the next sequential company code (e.g., Partner-001, Partner-002 via NextSequence) to isolate repeat partnerships, and create structured master records automatically.",
+        "Duplicate-Safe Dual Evaluation Flow (PartnershipEvaluationAutomation): Automated two-sided evaluation capture (one internal, one external) using FormResponseId duplicate checks (If Duplicate) and relational parent validation (Get parent partnership + If Valid Single Match) before writing linked evaluation entries.",
+        "Analytics-Ready Design: Standardized date windows, lookup keys, stage columns, and categorical fields across all three lists to support direct Power BI ingestion once operational volume accumulates in 2027."
+      ],
+      "impact": "Delivered a fully tested, production-ready partnership governance system deployed for Moassast Zawag's 2027 operational rollout. Eliminated manual data entry and duplicate submission risks across intake and dual evaluations, enforced strict parent-child data integrity through automated company codes, and established a clean relational backbone ready for direct Power BI KPI reporting.",
+      "github": "",
+      "demo": "",
+      "cover": "assets/projects/project-1798563005798-1.png",
+      "diagram": "generic",
+      "images": [
+        "assets/projects/project-1798563005798-1.png",
+        "assets/projects/project-1798563005798-2.png",
+        "assets/projects/project-1798563005798-3.png",
+        "assets/projects/project-1798563005798-4.png",
+        "assets/projects/project-1798563005798-5.png",
+        "assets/projects/project-1798563005798-6.png",
+        "assets/projects/project-1798563005798-7.png"
+      ]
     }
   ],
   "experience": [
