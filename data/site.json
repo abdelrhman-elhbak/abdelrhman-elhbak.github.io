@@ -457,11 +457,6 @@
         "label": "whatsapp",
         "url": "https://wa.me/201200788264",
         "icon": "whatsapp"
-      },
-      {
-        "label": "Email",
-        "url": "abdelrhman.elhbak.work@gmail.com",
-        "icon": "mail"
       }
     ],
     "footer": "©  Abdelrhman Elhbak"
