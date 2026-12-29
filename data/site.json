@@ -326,6 +326,47 @@
         "assets/projects/project-1798563005798-6.png",
         "assets/projects/project-1798563005798-7.png"
       ]
+    },
+    {
+      "id": "project-1798563930580",
+      "title": "SmartHire AI — Multi-Tenant SaaS Recruitment Automation Platform",
+      "category": "AI & n8n Automation",
+      "date": "Dec 2026 · DEPI Graduation Project (Team of 5)",
+      "featured": true,
+      "summary": "End-to-end multi-tenant SaaS recruitment platform (DEPI AI & Automation graduation project, defended Dec 2026) automating the full hiring cycle from requisition approval to job closure. Built on Next.js 15, 16 n8n workflows, PostgreSQL (Supabase), and evidence-backed AI screening that never auto-rejects candidates. My Role: Project Lead & Backend Architect.",
+      "metrics": [
+        "16 n8n Workflows",
+        "18 DB Tables · 33 Functions",
+        "28 Webhook Endpoints",
+        "27 Vitest Tests"
+      ],
+      "tech": [
+        "16 n8n Workflows",
+        "18 DB Tables · 33 Functions",
+        "28 Webhook Endpoints",
+        "27 Vitest Tests"
+      ],
+      "problem": "Small and mid-sized teams typically run hiring across disconnected spreadsheets, email threads, and chat approvals—leading to lost CVs, duplicate interviews, no audit trail, and unmeasurable hiring KPIs. While AI can accelerate CV screening, letting a language model unilaterally reject candidates introduces silent errors, bias, and prompt-injection risks.",
+      "architecture": [
+        "Small and mid-sized teams typically run hiring across disconnected spreadsheets, email threads, and chat approvals—leading to lost CVs, duplicate interviews, no audit trail, and unmeasurable hiring KPIs. While AI can accelerate CV screening, letting a language model unilaterally reject candidates introduces silent errors, bias, and prompt-injection risks."
+      ],
+      "impact": "Successfully defended and passed as the DEPI AI & Automation graduation project (December 2026). Delivered a reproducible, end-to-end SaaS demonstration covering a 12-stage hiring lifecycle, 13 live database-computed recruitment KPIs (dashboard, CSV export, and automated weekly Arabic reports), and complete auditability—keeping every approval, rejection, and hiring decision strictly under human authority.",
+      "github": "https://github.com/abdelrhman-elhbak/N8N-graduation-project-AI-Recruitment-Pipeline-Screen-Rank-Schedule-",
+      "demo": "",
+      "cover": "assets/projects/project-1798563930580-1.png",
+      "diagram": "generic",
+      "images": [
+        "assets/projects/project-1798563930580-1.png",
+        "assets/projects/project-1798563930580-2.png",
+        "assets/projects/project-1798563930580-3.png",
+        "assets/projects/project-1798563930580-4.png",
+        "assets/projects/project-1798563930580-5.png",
+        "assets/projects/project-1798563930580-6.png",
+        "assets/projects/project-1798563930580-7.png",
+        "assets/projects/project-1798563930580-8.png",
+        "assets/projects/project-1798563930580-9.png",
+        "assets/projects/project-1798563930580-10.png"
+      ]
     }
   ],
   "experience": [
