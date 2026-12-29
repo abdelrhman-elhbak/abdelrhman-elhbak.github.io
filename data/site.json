@@ -324,6 +324,48 @@
       "cover": "",
       "diagram": "manufacturing",
       "images": []
+    },
+    {
+      "id": "project-1798558562168",
+      "title": "Manufacturing Downtime Analysis — DEPI Graduation Project (1st Place)",
+      "category": "BI & Dashboards",
+      "date": "2025 · Team Project (iLearn)",
+      "featured": true,
+      "summary": "End-to-end production downtime analytics case study (1st Place — DEPI Data Analysis graduation project evaluation, team project at iLearn). Built data-cleaning pipelines in Excel Power Query and Python (Pandas), then modeled and visualized 38 production batches across interactive Power BI and Tableau dashboards covering KPI tracking, shift impact, and root-cause Pareto analysis.",
+      "metrics": [
+        "1st Place (iLearn)",
+        "35.98% Downtime Impact",
+        "80.4% Top-5 Pareto",
+        "Power BI + Tableau"
+      ],
+      "tech": [
+        "Power BI",
+        "Tableau",
+        "Excel (Power Query)",
+        "Python (Pandas)",
+        "Pareto Analysis",
+        "Root-Cause Analytics"
+      ],
+      "problem": "A beverage bottling line covering 6 products, 4 operators, and 3 shifts recorded 1,388 minutes of downtime (23 hr 8 min) across 38 batches over 4 tracked days (Aug 29 – Sep 2, 2024). Raw logs arrived in wide, unstandardized tables with mixed product-size units (ml vs. L) and overnight shifts crossing midnight, blocking root-cause tracking until cleaned and modeled.",
+      "architecture": [
+        "Prepared normalized staging tables in Excel Power Query (Date Table, Line_Productivity_PQ, Products_PQ, Line_Downtime_PQ, and Downtime_Factors_PQ) feeding downstream BI models.",
+        "Built Python (Pandas) cleaning and transformation steps: resolved overnight batch durations crossing midnight, mapped Morning/Afternoon/Night shifts, unified product sizes into Size_ml, and unpivoted wide downtime columns with pd.melt().",
+        "Modeled 5 relational tables (DateTable, Line productivity, Line downtime, Products, and Downtime factors) inside Power BI Desktop and built a two-page executive report (Downtime Analysis & Causes Analysis) alongside a parallel Tableau dashboard with dynamic Top-80% Pareto filtering.",
+        "Team Project — awarded 1st Place in the DEPI Data Analysis graduation project evaluation at iLearn."
+      ],
+      "impact": "Quantified total production time (64 hrs 18 min) vs. ideal runtime (41 hrs 10 min), pinpointing 35.98% downtime impact (5 hrs 47 min average per day) with only 3 of 38 batches hitting ideal duration. Isolated the top 5 causes driving 80.40% of total downtime (1,116 of 1,388 minutes), led by Machine adjustment (332 mins) and Machine failure (254 mins). Showed operator-attributed causes drove 55.91% of downtime (vs. 44.09% non-operator), Afternoon shifts peaked at 42.07%, and Cola (600 ml) had the highest product impact (12.8%)—giving operations clear maintenance and training priorities.",
+      "github": "",
+      "demo": "",
+      "cover": "assets/projects/project-1798558562168-1.png",
+      "diagram": "generic",
+      "images": [
+        "assets/projects/project-1798558562168-1.png",
+        "assets/projects/project-1798558562168-2.png",
+        "assets/projects/project-1798558562168-3.png",
+        "assets/projects/project-1798558562168-4.png",
+        "assets/projects/project-1798558562168-5.png",
+        "assets/projects/project-1798558562168-6.png"
+      ]
     }
   ],
   "experience": [
