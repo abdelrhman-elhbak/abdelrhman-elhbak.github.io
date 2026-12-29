@@ -197,135 +197,6 @@
   ],
   "projects": [
     {
-      "id": "smarthire-ai",
-      "title": "SmartHire AI — Multi-Tenant Recruitment SaaS",
-      "category": "AI & n8n Automation",
-      "date": "2026",
-      "featured": true,
-      "summary": "An end-to-end recruitment pipeline: CVs screened on six weighted criteria, candidates ranked, interviews scheduled — across tenants whose data never mixes.",
-      "metrics": [
-        "16 n8n workflows",
-        "18 PostgreSQL tables · RLS",
-        "15 modules"
-      ],
-      "tech": [
-        "n8n",
-        "Supabase",
-        "PostgreSQL",
-        "Next.js",
-        "Row-Level Security"
-      ],
-      "problem": "Recruitment screening, ranking and scheduling were hand-offs between people and spreadsheets — slow, hard to keep consistent, and impossible to run for several tenants without their data bleeding together.",
-      "architecture": [
-        "16 n8n workflows orchestrating the pipeline end to end.",
-        "18 relational PostgreSQL tables on Supabase, with Row-Level Security for tenant isolation.",
-        "15 modules covering the recruitment cycle.",
-        "An automated 6-criteria weighted CV screening engine.",
-        "Next.js front end on top of the Supabase API."
-      ],
-      "impact": "One platform that screens and ranks CVs on six weighted criteria and runs the recruitment cycle — screening, ranking, scheduling — as an automated pipeline, with each tenant's data isolated at the database level.",
-      "github": "https://github.com/abdelrhman-elhbak/N8N-graduation-project-AI-Recruitment-Pipeline-Screen-Rank-Schedule-",
-      "demo": "",
-      "cover": "",
-      "diagram": "smarthire",
-      "images": []
-    },
-    {
-      "id": "zawag-tracking",
-      "title": "Moassast Zawag — Operations & Financial Tracking System",
-      "category": "BI & Dashboards",
-      "date": "2025 — now",
-      "featured": true,
-      "summary": "A local-network MS Access system with a VBA front end, feeding three automated Excel models and Power BI dashboards across a multi-project operation.",
-      "metrics": [
-        "7 employees",
-        "5 departments",
-        "20+ projects",
-        "3 Excel models"
-      ],
-      "tech": [
-        "MS Access",
-        "VBA",
-        "Advanced Excel",
-        "Power BI",
-        "SharePoint"
-      ],
-      "problem": "A multi-project operation ran on scattered spreadsheets: staff activity sat apart from targets, and nothing produced an audit-ready trail across departments.",
-      "architecture": [
-        "A split MS Access system on a local network — backend database plus a VBA front end.",
-        "3 automated Excel models fed from that backend.",
-        "Power BI dashboards for KPI reporting.",
-        "Centralized accountability tracking (calls, outreach, correspondence, field visits) alongside target metrics."
-      ],
-      "impact": "KPI tracking across 7 employees, 5 departments and 20+ projects, replacing scattered spreadsheets with an audit-ready reporting pipeline.",
-      "github": "",
-      "demo": "",
-      "cover": "",
-      "diagram": "zawag",
-      "images": []
-    },
-    {
-      "id": "sharepoint-partnerships",
-      "title": "SharePoint Partnership Management System",
-      "category": "Data Systems",
-      "date": "SharePoint",
-      "featured": false,
-      "summary": "A three-list workflow covering intake, active transactions and dual evaluations, with a company-code schema that keeps repeat partners distinguishable from first-time ones.",
-      "metrics": [
-        "3 lists",
-        "Company code 001 / 002",
-        "Dual evaluation"
-      ],
-      "tech": [
-        "SharePoint",
-        "Lists",
-        "Forms",
-        "Workflow design"
-      ],
-      "problem": "Partnership intake, live transactions and partner evaluations lived in different places, and repeat partners were not distinguishable from first-time ones.",
-      "architecture": [
-        "A 3-list SharePoint workflow: intake forms, active transactions, dual evaluations.",
-        "A structured company-code schema (001, 002) to separate repeat partnerships.",
-        "Forms-driven intake so new partnerships enter the system through one controlled path."
-      ],
-      "impact": "One place for the whole partnership lifecycle — intake, transaction, evaluation — with repeat partnerships readable at a glance from their code.",
-      "github": "",
-      "demo": "",
-      "cover": "",
-      "diagram": "sharepoint",
-      "images": []
-    },
-    {
-      "id": "manufacturing-dashboard",
-      "title": "Manufacturing Operations Analytics Dashboard",
-      "category": "BI & Dashboards",
-      "date": "2025",
-      "featured": true,
-      "summary": "An end-to-end analytical reporting solution for manufacturing operations, built as the DEPI Data Analysis graduation project — awarded 1st place in the track evaluation.",
-      "metrics": [
-        "1st place — DEPI",
-        "End-to-end reporting",
-        "2025"
-      ],
-      "tech": [
-        "Data preparation",
-        "KPI modelling",
-        "Dashboard design"
-      ],
-      "problem": "Manufacturing operations needed KPI performance and trends surfaced from raw operational data, not buried in flat exports.",
-      "architecture": [
-        "An end-to-end analytical reporting solution — data preparation through to the reporting layer.",
-        "KPI performance and trend reporting designed for operational review.",
-        "Built as the DEPI Data Analysis graduation project."
-      ],
-      "impact": "Awarded 1st place in the DEPI Data Analysis track evaluation.",
-      "github": "",
-      "demo": "",
-      "cover": "",
-      "diagram": "manufacturing",
-      "images": []
-    },
-    {
       "id": "project-1798558562168",
       "title": "Manufacturing Downtime Analysis — DEPI Graduation Project (1st Place)",
       "category": "BI & Dashboards",
@@ -365,6 +236,52 @@
         "assets/projects/project-1798558562168-4.png",
         "assets/projects/project-1798558562168-5.png",
         "assets/projects/project-1798558562168-6.png"
+      ]
+    },
+    {
+      "id": "project-1798561402676",
+      "title": "End-to-End Employee Tracking & Executive BI System (Moassast Zawag)",
+      "category": "Data Systems",
+      "date": "Dec 2025 – Present · Remote Client (KSA)",
+      "featured": true,
+      "summary": "Architected and evolved an end-to-end operational tracking and executive BI system for a Saudi non-profit organization. Upgraded the data layer from a SharePoint-hosted Excel database to a local-network Split MS Access architecture (3,420+ records, Arabic VBA front-end) feeding 3 automated Excel Data Model workbooks and a 12-page Power BI executive report across 7 employees, 5 departments, and 20+ projects.",
+      "metrics": [
+        "3,420+ Records",
+        "12-Page Power BI",
+        "7 Staff · 20+ Projects",
+        "Split MS Access + VBA"
+      ],
+      "tech": [
+        "MS Access (Split DB & VBA)",
+        "Power BI",
+        "Advanced Excel",
+        "Power Query & Power Pivot",
+        "CUBEVALUE / DAX",
+        "Star Schema Modeling"
+      ],
+      "problem": "Operational activities (calls, WhatsApp outreach, field visits, correspondence, and fundraising targets) across 7 employees, multiple departments, and 20+ projects were difficult to govern and consolidate into reliable weekly, monthly, quarterly, and year-over-year management reports. As transaction volume grew past 3,400 records, the initial SharePoint-hosted Excel database needed a more resilient multi-user entry layer without breaking downstream executive reporting.",
+      "architecture": [
+        "Phase 1 → Phase 2 Upgrade: Migrated the initial SharePoint-hosted Excel database to a local-network Split MS Access architecture—separating a centralized Back-End database (3,420+ records) on the manager's host machine from lightweight Arabic VBA Front-End data-entry forms deployed to employee workstations.",
+        "Automated Excel Reporting Layer: Connected Power Query directly to the Access Back-End to refresh 3 analytical workbooks (Weekly/Monthly/Quarterly KPI tracking, Financial Management reporting, and 2025 vs. 2026 YoY comparison) powered by Power Pivot Data Models, DAX measures, and dynamic CUBEVALUE / CUBEMEMBER formulas.",
+        "12-Page Power BI Executive Suite: Modeled a structured star schema (dim tables for Employees, Projects, Units, and Dates plus a dedicated _Measures table and target tables) delivering executive KPIs across overall performance, units, projects, real estate, operational activity, and 2025 vs. 2026 monthly growth and target-achievement comparisons.",
+        "Data Governance & Privacy: Enforced structured dropdown lookups and standardized entry fields across employee forms to maintain audit-ready records across all reporting tiers."
+      ],
+      "impact": "Replaced fragmented manual tracking with a single-source-of-truth reporting pipeline used actively by management to monitor weekly, monthly, quarterly, and annual targets across 7 employees, 5 departments, and 20+ projects. Preserved full continuity of all Excel and Power BI analytical outputs during the Excel-to-Access backend upgrade, giving leadership real-time visibility into financial variance, channel activity, and 2025 vs. 2026 year-over-year growth.",
+      "github": "",
+      "demo": "",
+      "cover": "assets/projects/project-1798561402676-1.png",
+      "diagram": "generic",
+      "images": [
+        "assets/projects/project-1798561402676-1.png",
+        "assets/projects/project-1798561402676-2.png",
+        "assets/projects/project-1798561402676-3.png",
+        "assets/projects/project-1798561402676-4.png",
+        "assets/projects/project-1798561402676-5.png",
+        "assets/projects/project-1798561402676-6.png",
+        "assets/projects/project-1798561402676-7.png",
+        "assets/projects/project-1798561402676-8.png",
+        "assets/projects/project-1798561402676-9.png",
+        "assets/projects/project-1798561402676-10.png"
       ]
     }
   ],
